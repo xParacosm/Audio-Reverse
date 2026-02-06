@@ -1,0 +1,147 @@
+:root {
+  color-scheme: light;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  background: #f6f6f9;
+  color: #1b1d2a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+  display: grid;
+  gap: 32px;
+}
+
+header h1 {
+  font-size: 2.4rem;
+  margin-bottom: 8px;
+}
+
+header p {
+  margin: 0;
+  font-size: 1rem;
+  color: #4b4f65;
+}
+
+.panel {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 16px 40px rgba(26, 32, 44, 0.08);
+  display: grid;
+  gap: 20px;
+}
+
+.file-input {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+  background: #1a73e8;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 999px;
+  cursor: pointer;
+  width: fit-content;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.file-input:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(26, 115, 232, 0.25);
+}
+
+.file-input input {
+  display: none;
+}
+
+.status {
+  font-weight: 600;
+  color: #2d3148;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.controls button {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  background: #edf2ff;
+  color: #1a3cb1;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.controls button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.controls button:not(:disabled):hover {
+  background: #d7e2ff;
+  transform: translateY(-1px);
+}
+
+.progress {
+  display: grid;
+  gap: 8px;
+}
+
+.progress .label {
+  font-weight: 600;
+  color: #4b4f65;
+}
+
+.progress .bar {
+  width: 100%;
+  height: 10px;
+  background: #edf0f6;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress .fill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #1a73e8, #5a9bff);
+  transition: width 0.1s linear;
+}
+
+.progress .time {
+  font-size: 0.9rem;
+  color: #5b6076;
+}
+
+ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #4b4f65;
+}
+
+@media (max-width: 640px) {
+  .controls {
+    flex-direction: column;
+  }
+
+  .file-input {
+    width: 100%;
+    justify-content: center;
+  }
+}

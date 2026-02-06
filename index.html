@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Audio Reverse Tool</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Audio Reverse Tool</h1>
+        <p>Upload an audio file and play it backwards in your browser.</p>
+      </header>
+
+      <section class="panel">
+        <label class="file-input">
+          <span>Select audio file</span>
+          <input id="audioFile" type="file" accept="audio/*" />
+        </label>
+
+        <div class="status" id="status">No file loaded.</div>
+
+        <div class="controls">
+          <button id="playOriginal" disabled>Play Original</button>
+          <button id="playReversed" disabled>Play Reversed</button>
+          <button id="stop" disabled>Stop</button>
+        </div>
+
+        <div class="progress">
+          <div class="label">Playback</div>
+          <div class="bar" aria-hidden="true">
+            <div class="fill" id="progressFill"></div>
+          </div>
+          <div class="time" id="time">00:00 / 00:00</div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Tips</h2>
+        <ul>
+          <li>Large files may take a moment to process.</li>
+          <li>Playback happens locally in your browser.</li>
+          <li>Use headphones for the best experience.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
